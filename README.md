@@ -1,2 +1,2 @@
 # Velocity
-Simple Kernel
+Simple OS
